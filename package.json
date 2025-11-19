@@ -1,0 +1,17 @@
+{
+  "name": "video-downloader-template",
+  "version": "1.0.0",
+  "description": "Safe template for a video downloader frontend + backend (requires external downloader integration)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "axios": "^1.4.0",
+    "body-parser": "^1.20.2"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
